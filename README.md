@@ -14,7 +14,7 @@ See the file '''[Contributing](Contributing.md)''' for more information on how y
 
 ## License
 
-See the file '''[UNLICENSE](UNLICENSE)''' for more information. In addition, product or corporate names may be trademarks or registered trademarks and are used only for identification and explanation without intent to infringe.
+See the file '''[LICENSE](LICENSE)''' for more information. In addition, product or corporate names may be trademarks or registered trademarks and are used only for identification and explanation without intent to infringe.
 
 ## AI policy
 
