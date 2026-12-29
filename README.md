@@ -10,12 +10,12 @@ Links to GitHub repositories containing Python source code for books from variou
 
 ## Contributions
 
-See the file '''[Contributing](Contributing.md)''' for more information on how you can contribute to this repository.
+See the file [Contributing](Contributing.md) for more information on how you can contribute to this repository.
 
 ## License
 
-See the file '''[LICENSE](LICENSE)''' for more information. In addition, product or corporate names may be trademarks or registered trademarks and are used only for identification and explanation without intent to infringe.
+See the file [LICENSE](LICENSE) for more information. In addition, product or corporate names may be trademarks or registered trademarks and are used only for identification and explanation without intent to infringe.
 
 ## AI policy
 
-See the file '''[AI](AI.md)'''.
+See the file [AI](AI.md).
